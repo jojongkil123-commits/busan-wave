@@ -1,0 +1,19 @@
+{
+ "width": 1440,
+ "height": 721,
+ "uMin": -23.12109375,
+ "uMax": 26.06640625,
+ "vMin": -23.020553588867188,
+ "vMax": 27.104446411132812,
+ "west": -180.0,
+ "east": 179.75,
+ "south": -90.0,
+ "north": 90.0,
+ "maxWindMs": 30.674860384419695,
+ "landOk": true,
+ "fh": 336,
+ "source": "ECMWF (CC BY 4.0) IFS 10m wind",
+ "run": "20261205 06Z",
+ "srcRun": "20261205 00Z",
+ "srcStep": 342
+}
