@@ -1,0 +1,24 @@
+{
+ "width": 1440,
+ "height": 721,
+ "uMin": -7.855026303903091,
+ "uMax": 11.037372765886541,
+ "vMin": -6.388971192498272,
+ "vMax": 6.909688115196959,
+ "west": -180.0,
+ "east": 179.75,
+ "south": -90.0,
+ "north": 90.0,
+ "maxWaveM": 11.113776922225952,
+ "filled": true,
+ "fh": 204,
+ "source": "ECMWF (CC BY 4.0) IFS-WAM swh+mwd",
+ "coastFill": {
+  "iters": 2,
+  "lsmMax": 0.75,
+  "cells": 9228
+ },
+ "run": "20261226 06Z",
+ "srcRun": "20261226 00Z",
+ "srcStep": 210
+}
